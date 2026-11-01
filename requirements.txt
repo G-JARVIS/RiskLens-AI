@@ -1,0 +1,14 @@
+﻿pandas
+numpy
+scikit-learn
+xgboost
+optuna
+shap
+mlflow
+fastapi
+uvicorn
+streamlit
+requests
+joblib
+pytest
+httpx
