@@ -1,0 +1,10 @@
+﻿RiskLens AI
+Author: Gandharva (https://github.com/G-JARVIS)
+
+The overall workflow idea (Optuna tuning + MLflow tracking + FastAPI serving)
+was inspired by Adeemy/end-to-end-ml (MIT License):
+https://github.com/Adeemy/end-to-end-ml
+
+No code from that repository is included here. The vendor-risk dataset
+generator, training script, SHAP explanations, review flag, API, dashboard
+and tests were written for this project.
